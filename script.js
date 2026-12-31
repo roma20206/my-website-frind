@@ -1,5 +1,5 @@
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
-const src=i=>window.PHOTOS?PHOTOS[i]:`images/${String(i+1).padStart(2,'0')}.jpg`;
+const src=i=>window.PHOTOS?PHOTOS[i]:`${i+1}.jpg`;
 const caps=['أحلى صدفة في حياتي.','ناس دخلت حياتي بالصدفة وبقت جزء منها.','ضحك من القلب وذكريات ملهاش بديل.','الجامعة كانت أحلى بيكم.','أيام بسيطة بس ناسها غالية.','فاكرين اليوم ده؟ 😂','كل صورة وراها حكاية.','أحلى ناس وأحلى أيام.','يا رب نعيش ذكريات أحلى من دي.','لو رجع بيا الزمن، هختار أعرفكم تاني.'];
 $$('[data-p]').forEach(e=>e.src=src(e.dataset.p-1));
 SIZES.forEach(([w,h],i)=>{
